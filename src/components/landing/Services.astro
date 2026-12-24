@@ -6,159 +6,141 @@ import maintenanceImg from "../../assets/gallery/im-38.jpg";
 import salesImg from "../../assets/gallery/im-46.jpg";
 import contractorsImg from "../../assets/gallery/im-52.jpg";
 import CustomLink from "../custom-link.astro";
+
+const services = [
+  {
+    image: newPoolImg,
+    alt: "New Construction",
+    title: "New Construction",
+    text: "We design and build custom pools that match your style, space, and budget. From modern designs to traditional layouts, we handle the entire construction process from start to finish.",
+    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>`,
+  },
+  {
+    image: renovationImg,
+    alt: "Renovations",
+    title: "Renovations",
+    text: "Transform old or damaged pools into stunning new outdoor spaces. Resurfacing, tile replacement, decking, lighting, equipment upgrades — we do it all.",
+    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>`,
+  },
+  {
+    image: maintenanceImg,
+    alt: "Weekly Service",
+    title: "Weekly Service",
+    text: "Keep your water clear, clean, and safe. Our maintenance team handles chemicals, cleaning, equipment checks, and weekly service visits.",
+    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>`,
+  },
+  {
+    image: salesImg,
+    alt: "Sales",
+    title: "Equipment Sales",
+    text: "We offer pumps, filters, heaters, lights, automation systems, and more — everything you need to keep your pool running efficiently.",
+    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>`,
+  },
+  {
+    image: contractorsImg,
+    alt: "Commercial and Residential",
+    title: "Commercial & Residential",
+    text: "We serve both residential and commercial clients — from homes and backyards to hotels, apartments, HOAs, and commercial properties.",
+    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>`,
+  },
+];
 ---
 
-<section class="w-full py-16 md:py-24 bg-gray-50">
-  <div class="max-w-6xl mx-auto px-5">
+<section class="w-full py-20 md:py-28 bg-gray-50 relative overflow-hidden">
+  <!-- Decorative background -->
+  <div class="absolute top-0 right-0 w-96 h-96 bg-blue-100/50 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+  <div class="absolute bottom-0 left-0 w-80 h-80 bg-amber-100/40 rounded-full blur-3xl translate-y-1/2 -translate-x-1/3"></div>
+
+  <div class="relative z-10 max-w-6xl mx-auto px-5">
     <!-- Section Header -->
-    <div 
-      class="text-center mb-12"
-      data-aos="fade-up"
-    >
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-        Services
+    <div class="text-center mb-14" data-aos="fade-up">
+      <div class="inline-block bg-blue-800/10 text-blue-800 px-4 py-1.5 rounded-full text-sm font-semibold mb-5 border border-blue-800/15">
+        What We Do
+      </div>
+      <h2 class="text-3xl md:text-5xl font-bold text-gray-900 mb-4">
+        Our Services
       </h2>
-      <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-        Commercial and Residential
+      <p class="text-lg text-gray-500 max-w-xl mx-auto">
+        Commercial and residential pool solutions across South Florida.
       </p>
     </div>
 
-    <!-- Services List -->
-    <div class="flex flex-col gap-4 md:gap-6 mb-10">
-      <!-- Service Card 1 -->
-      <div
-        class="bg-white shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100 overflow-hidden flex flex-col md:flex-row"
-        data-aos="fade-up"
-        data-aos-delay="100"
-      >
-        <Image
-          src={newPoolImg}
-          alt="New Construction"
-          class="w-full md:w-64 h-48 md:h-48 object-cover shrink-0"
-          width={512}
-          height={384}
-          quality={100}
-        />
-        <div class="p-4 md:p-6">
-          <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-            New Construction
-          </h3>
-          <p class="text-sm md:text-base text-gray-700 leading-relaxed">
-            We design and build custom pools that match your style, space, and
-            budget. From modern designs to traditional layouts, we handle the
-            entire construction process from start to finish.
-          </p>
+    <!-- Top row: 3 cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 mb-5 md:mb-6">
+      {services.slice(0, 3).map((service, i) => (
+        <div
+          class="group relative bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-100 hover:border-blue-200 transition-all duration-300 hover:-translate-y-1"
+          data-aos="fade-up"
+          data-aos-delay={i * 100}
+        >
+          <!-- Image -->
+          <div class="relative h-52 overflow-hidden">
+            <Image
+              src={service.image}
+              alt={service.alt}
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              width={600}
+              height={400}
+              quality={85}
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            <!-- Icon badge -->
+            <div class="absolute bottom-3 left-4 bg-amber-400 text-blue-900 w-10 h-10 rounded-xl flex items-center justify-center shadow-lg">
+              <Fragment set:html={service.icon} />
+            </div>
+          </div>
+          <!-- Content -->
+          <div class="p-5 md:p-6">
+            <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2">
+              {service.title}
+            </h3>
+            <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+              {service.text}
+            </p>
+          </div>
         </div>
-      </div>
+      ))}
+    </div>
 
-      <!-- Service Card 2 -->
-      <div
-        class="bg-white shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100 overflow-hidden flex flex-col md:flex-row"
-        data-aos="fade-up"
-        data-aos-delay="200"
-      >
-        <Image
-          src={renovationImg}
-          alt="Renovations"
-          class="w-full md:w-64 h-48 md:h-48 object-cover shrink-0"
-          width={512}
-          height={384}
-          quality={100}
-        />
-        <div class="p-4 md:p-6">
-          <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-            Renovations
-          </h3>
-          <p class="text-sm md:text-base text-gray-700 leading-relaxed">
-            Transform old or damaged pools into stunning new outdoor spaces.
-            Resurfacing, tile replacement, decking, lighting, equipment upgrades
-            — we do it all.
-          </p>
+    <!-- Bottom row: 2 cards centered -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6 max-w-4xl mx-auto mb-12">
+      {services.slice(3).map((service, i) => (
+        <div
+          class="group relative bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-100 hover:border-blue-200 transition-all duration-300 hover:-translate-y-1"
+          data-aos="fade-up"
+          data-aos-delay={300 + i * 100}
+        >
+          <!-- Image -->
+          <div class="relative h-52 overflow-hidden">
+            <Image
+              src={service.image}
+              alt={service.alt}
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              width={600}
+              height={400}
+              quality={85}
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+            <!-- Icon badge -->
+            <div class="absolute bottom-3 left-4 bg-amber-400 text-blue-900 w-10 h-10 rounded-xl flex items-center justify-center shadow-lg">
+              <Fragment set:html={service.icon} />
+            </div>
+          </div>
+          <!-- Content -->
+          <div class="p-5 md:p-6">
+            <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2">
+              {service.title}
+            </h3>
+            <p class="text-sm md:text-base text-gray-600 leading-relaxed">
+              {service.text}
+            </p>
+          </div>
         </div>
-      </div>
-
-      <!-- Service Card 3 -->
-      <div
-        class="bg-white shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100 overflow-hidden flex flex-col md:flex-row"
-        data-aos="fade-up"
-        data-aos-delay="300"
-      >
-        <Image
-          src={maintenanceImg}
-          alt="Weekly Service"
-          class="w-full md:w-64 h-48 md:h-48 object-cover shrink-0"
-          width={512}
-          height={384}
-          quality={100}
-        />
-        <div class="p-4 md:p-6">
-          <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-            Weekly Service
-          </h3>
-          <p class="text-sm md:text-base text-gray-700 leading-relaxed">
-            Keep your water clear, clean, and safe. Our maintenance team handles
-            chemicals, cleaning, equipment checks, and weekly service visits.
-          </p>
-        </div>
-      </div>
-
-      <!-- Service Card 4 -->
-      <div
-        class="bg-white shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100 overflow-hidden flex flex-col md:flex-row"
-        data-aos="fade-up"
-        data-aos-delay="400"
-      >
-        <Image
-          src={salesImg}
-          alt="Sales"
-          class="w-full md:w-64 h-48 md:h-48 object-cover shrink-0"
-          width={512}
-          height={384}
-          quality={100}
-        />
-        <div class="p-4 md:p-6">
-          <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-            Sales
-          </h3>
-          <p class="text-sm md:text-base text-gray-700 leading-relaxed">
-            We offer pumps, filters, heaters, lights, automation systems, and
-            more — everything you need to keep your pool running efficiently.
-          </p>
-        </div>
-      </div>
-
-      <!-- Service Card 5 -->
-      <div
-        class="bg-white shadow-md hover:shadow-xl transition-shadow duration-300 border border-gray-100 overflow-hidden flex flex-col md:flex-row"
-        data-aos="fade-up"
-        data-aos-delay="500"
-      >
-        <Image
-          src={contractorsImg}
-          alt="Commercial and Residential"
-          class="w-full md:w-64 h-48 md:h-48 object-cover shrink-0"
-          width={512}
-          height={384}
-          quality={100}
-        />
-        <div class="p-4 md:p-6">
-          <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-2 md:mb-3">
-            Commercial & Residential
-          </h3>
-          <p class="text-sm md:text-base text-gray-700 leading-relaxed">
-            We serve both residential and commercial clients — from homes and
-            backyards to hotels, apartments, HOAs, and commercial properties.
-          </p>
-        </div>
-      </div>
+      ))}
     </div>
 
     <!-- CTA Button -->
-    <div 
-      class="flex justify-center"
-      data-aos="fade-up"
-      data-aos-delay="600"
-    >
+    <div class="flex justify-center" data-aos="fade-up" data-aos-delay="500">
       <CustomLink href="/services" children="View All Services" />
     </div>
   </div>
